@@ -1,23 +1,5 @@
+# Bitvise SSH Client
 
-
-
-<div align="center">
-
-# ❖ Bitvise SSH Client — Secure SSH, SFTP & Tunneling Suite ❖
-
-
-
-**Advanced Graphical & Command-Line SSH2 Client, SFTP File Transfer Utility, and TCP/IP Port Forwarding Tool for Windows.**
-
-*Enterprise-grade terminal emulation (`bvterm`, `xterm`, `vt100`), single-click Remote Desktop (RDP) forwarding, post-quantum cryptography, and portable CLI automation.*
-
-
-</div>
-
----
-
-## 🔍Download latest version from Releases:
-https://github.com/TunnelierSSH/Bitvise-SSH-Client/releases/tag/1.0
 
 **Bitvise SSH Client** is a fast, flexible, and full-featured **SSH and SFTP client for Windows**. Built for system administrators, DevOps engineers, network architects, and developers, it combines a rich multi-tabbed graphical workspace with a complete suite of unattended command-line tools (`sftpc`, `sexec`, `stermc`, `stnlc`).
 
@@ -25,7 +7,7 @@ Designed for clean, reliable operation without bloatware or telemetry, it enable
 
 ---
 
-## ✨ Key Capabilities & Features
+## Key Capabilities & Features
 
 ### 🖥️ State-of-the-Art Terminal Emulation
 * **Multi-Protocol Console:** Full support for **`bvterm`**, **`xterm`**, and **`vt100`** protocols with large scrollback buffers, Unicode rendering, font ligatures, and customizable **Dark Mode** themes.
