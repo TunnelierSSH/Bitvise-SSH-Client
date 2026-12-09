@@ -1,7 +1,9 @@
 # Bitvise SSH Client
 
 Download latest version from Releases:       
-https://github.com/bitvssh/Bitvise-SSH-Client/releases/tag/v9.69
+**https://github.com/bitvssh/Bitvise-SSH-Client/releases/tag/v9.69**
+
+---
 
 Bitvise SSH Client is a fast, flexible, and full-featured SSH and SFTP client for Windows. Built for system administrators, DevOps engineers, network architects, and developers, it combines a rich multi-tabbed graphical workspace with a complete suite of unattended command-line tools (`sftpc`, `sexec`, `stermc`, `stnlc`).
 
